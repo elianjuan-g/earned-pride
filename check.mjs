@@ -7,7 +7,7 @@ import { readFileSync, rmSync } from "node:fs";
 import assert from "node:assert/strict";
 
 const LINE =
-  "The boy who stutters rehearsed the morning announcements in an empty classroom for a month; today he read them all without stopping once.";
+  "His daughter spun once at the school gate, and the braid — practiced all winter on a mop — held, neat to the last strand.";
 
 rmSync("/output/entry.txt", { force: true });
 execFileSync(process.execPath, ["main.ts"], { cwd: import.meta.dirname, stdio: "inherit" });
